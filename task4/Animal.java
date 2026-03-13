@@ -23,13 +23,13 @@ public class Animal{
         }
         this.age=age;
     }
-    String getAnimalName(String animalName){
+    String getAnimalName(){
         return animalName;
     }
-    String getOwnerName(String ownerName){
+    String getOwnerName(){
         return ownerName;
     }
-    int getAge(int age){
+    int getAge(){
         return age;
     }
 
